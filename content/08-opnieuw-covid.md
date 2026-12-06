@@ -1,0 +1,7 @@
+# Opnieuw Covid
+
+Was ik net begonnen met dit programma, heb ik weer Covid… De vierde keer. Ik had echt gehoopt om het nooit meer te krijgen. Ook nu ben ik er behoorlijk ziek van: koorts, heel erg moe, een zere keel en overal pijn.
+Ik ben echt heel voorzichtig en ik mijd het liefst grote bijeenkomsten in de maanden waarin iedereen ziek is, maar nu was er geen ontkomen aan. Mijn man heeft me gewoon thuis aangestoken, damn. Hij is er snel vanaf, maar ik weet niet hoe lang ik er nu weer in zal blijven hangen. Het maakt me niet vrolijk. De gedachte dat je zo je best kan doen om vooruit te komen en dan elk jaar weer besmet kan raken vind ik erg deprimerend. Dat het RIVM niet eens meer informatie bijhoudt over Covid kan ik nauwelijks geloven. We zitten in de grootste Covid golf die er ooit geweest is - en bijna niemand weet het. De meeste mensen zijn het gaan zien als een griepje. Wie blijft nog thuis om anderen te beschermen? Ik vind het allemaal vreselijk deprimerend. Een schoolvoorbeeld van hoe je er niet mee om zou moeten gaan.
+Anyway, hoewel ik nu niet goed verder kan met mijn programma probeer ik mezelf op te beuren. De nieuwe inzichten betekenen immers dat het niet permanent hoeft te zijn, dus ook al is deze dip nog zo lang, het kan eindigen.
+Helaas moet ik nu mijn baseline aardig naar beneden bijstellen.
+Ik kan nu weinig, maar ik ga wel door met het ademhalingsprogramma. Dat is in ieder geval iets.

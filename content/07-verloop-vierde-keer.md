@@ -1,0 +1,13 @@
+# Het verloop van de vierde keer
+
+Ik was vergeten hoe veel geduld je nodig hebt voor 'de acute fase'. Dit duurt en duurt en ondertussen is alles wat ik doe te veel.
+In het begin voelde ik me elke dag een beetje beter, maar dat boog om in een neerwaartse spiraal; elke dag een stukje slechter. Het is een soort niemandsland waar ik in zit, in afwachting van betere tijden. Ik kan ook totaal niet meer inschatten hoe het met me gaat; soms voel ik me ellendig en zegt mijn Whoop dat het juist beter gaat of andersom.
+Ik merk dat de angst weer behoorlijk opkomt: is dit alweer te veel? Kan ik dit wel aan?
+
+En de brain fog is er ook weer. Ik weet niet wat ik erger vind, niet kunnen sporten of niet goed kunnen denken. De combinatie maakt me in ieder geval aardig depressief. De brain fog is ook sociaal heel onhandig. Soms onthou ik namen van mensen niet of weet ik ineens dingen niet meer. Ik voel me een beetje dement. Nou ja, dat past wel bij hoe veel ouder ik me ben gaan voelen door Covid.
+
+Ik kan niet wachten tot ik weer kan sporten. Maar voorlopig is alles te veel. Zelfs na een wandeling voel ik me uitgeput.
+Ik denk dat ik na de eerste keren Covid weer te snel intensief ben gaan sporten. Voor mij was dat normaal en ik merkte ook helemaal niet dat het te veel was. Maar dat schijnt niet goed te zijn. Ik hoorde dat ze in China zelfs adviseren om tot 3 maanden na Covid niet intensief te sporten. Nu waren ze in China met wel meer dingen rondom Covid heel radicaal, dus ik weet niet wat ik daarvan moet denken.
+Ik vind het heel moeilijk om goede informatie te vinden over wat te doen na herinfectie, zelfs op het Duitstalige internet. Dat zal ook wel te nieuw zijn. Of mensen met Long Covid zijn te moe om erover te berichten, heel begrijpelijk, maar extra moeilijk om goede informatie te verzamelen.
+
+Geduld dus en voorzichtig opbouwen. Ik moet me erbij neerleggen dat ik weer begin vanuit een dal. Ik had gehoopt op een andere baseline. Maar het belangrijkste inzicht is: ik kan hiervan terugkomen. En dat is al een hele andere insteek dan de gedachte: hier zit je mee voor de rest van je leven. Dus ondanks de psychologische tegenslag van alles weer opnieuw mee moeten maken, ondanks de verbijstering over een maatschappij die hier zo weinig tegen doet, ondanks de angst dat het nu kennelijk bij het leven hoort om af en toe opnieuw besmet te worden, ben ik positief. Ik heb iets om naar uit te kijken omdat ik weet dat je hiervan terug kan komen. Dat is ook de belangrijkste boodschap van deze site. En ik hoop dat ik daar veel mensen in Nederland mee kan bereiken, want die gedachte alleen al gun ik iedereen met long Covid.

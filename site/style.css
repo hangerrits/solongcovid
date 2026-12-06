@@ -1,0 +1,98 @@
+/* So long Covid – stylesheet
+   Ontwerp van mariannevanleeuwen.com, met zwart in plaats van rood.
+   Regel: één tekstkleur per vlak. Zwart = wit, zacht = zwart, wit = zwart. */
+:root{
+  --black:#0C0F14;
+  --soft:#EFEDE8;
+  --white:#fff;
+  --pad:clamp(24px,6vw,96px);
+  --font:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);background:var(--white);color:var(--black);-webkit-font-smoothing:antialiased;line-height:1.4}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+
+/* vlakken */
+.band{padding-left:var(--pad);padding-right:var(--pad)}
+.black{background:var(--black);color:var(--white)}
+.soft{background:var(--soft);color:var(--black)}
+.white{background:var(--white);color:var(--black)}
+
+/* menu */
+.nav{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center;padding:36px 0 0;font-size:20px}
+.brand{font-size:22px;font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:12px 36px}
+.nav a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+
+/* labels en onderstreepte links */
+.label{margin:0 0 28px;font-size:24px;font-weight:700}
+.more{display:inline-block;border-bottom:3px solid currentColor;padding-bottom:4px}
+a.more:hover{opacity:.7}
+.more-wrap{margin:40px 0 0;font-size:28px}
+
+/* hero (homepage) */
+.hero{min-height:760px;padding-bottom:96px;display:flex;flex-direction:column}
+.hero-in{max-width:1180px;margin-top:clamp(64px,10vw,140px)}
+.hero-title{margin:0;font-size:clamp(48px,10.5vw,152px);line-height:1;font-weight:400;letter-spacing:-.025em;overflow-wrap:anywhere}
+.hero-lead{margin:56px 0 0;max-width:1040px;font-size:clamp(26px,3vw,40px);line-height:1.3}
+
+/* quote */
+.quote{margin:0;max-width:1180px;font-size:clamp(40px,6.4vw,92px);line-height:1.08;letter-spacing:-.015em}
+.band.has-quote{padding-top:clamp(80px,12vw,180px);padding-bottom:clamp(80px,12vw,180px)}
+
+/* lijst met verhalen */
+.list{padding-top:clamp(72px,9vw,140px);padding-left:0;padding-right:0;padding-bottom:clamp(40px,6vw,96px)}
+.list .label{padding:0 var(--pad)}
+.row{display:block;padding:36px var(--pad);border-top:2px solid var(--black);transition:background .2s,color .2s}
+.row:last-child{border-bottom:2px solid var(--black)}
+.row:hover,.row:focus-visible{background:var(--black);color:var(--white)}
+.row:focus-visible{outline:3px solid var(--black);outline-offset:-3px}
+.row-title{margin:0;font-size:clamp(32px,4.6vw,64px);line-height:1.08;font-weight:400;letter-spacing:-.015em}
+.row-lead{margin:14px 0 0;max-width:760px;font-size:24px;line-height:1.4}
+.meta{margin:18px 0 0;font-size:20px;font-weight:700}
+
+/* tekstblok (over) */
+.text-block{padding-top:clamp(72px,9vw,140px);padding-bottom:clamp(72px,9vw,140px)}
+.about-1{margin:0;max-width:1040px;font-size:clamp(28px,3.4vw,48px);line-height:1.25}
+.about-2{margin:32px 0 0;max-width:1040px;font-size:clamp(22px,2.2vw,30px);line-height:1.4}
+
+/* paginakop (verhalen en overzichtspagina's) */
+.page-head{padding-bottom:clamp(56px,8vw,120px)}
+.page-head-in{max-width:1180px;margin-top:clamp(56px,8vw,120px)}
+.page-head .hero-title{font-size:clamp(40px,7.4vw,112px);line-height:1.04}
+.page-head .meta{margin-top:36px}
+
+/* leestekst */
+.prose{max-width:760px;margin:0 auto;padding:clamp(56px,7vw,112px) 0 clamp(72px,9vw,140px);font-size:clamp(20px,1.7vw,23px);line-height:1.65}
+.prose p{margin:0 0 1.3em}
+.prose p.lines{margin:0 0 1.3em}
+.prose h2{margin:2.2em 0 .7em;font-size:clamp(28px,3vw,40px);line-height:1.15;font-weight:700}
+.prose h3{margin:1.9em 0 .6em;font-size:clamp(23px,2.2vw,28px);line-height:1.25;font-weight:700}
+.prose ul,.prose ol{margin:0 0 1.3em;padding-left:1.4em}
+.prose li{margin:0 0 .6em}
+.prose li>ul,.prose li>ol{margin:.6em 0 0}
+.prose a{border-bottom:2px solid currentColor;overflow-wrap:anywhere}
+.prose a:hover{opacity:.7}
+.prose-section+.prose-section{margin-top:clamp(56px,7vw,96px);padding-top:clamp(40px,5vw,72px);border-top:2px solid var(--black)}
+.prose-section>h2:first-child{margin-top:0;font-size:clamp(32px,4vw,52px);font-weight:400;letter-spacing:-.015em}
+
+/* volgend verhaal */
+.next{display:block;padding-top:clamp(64px,9vw,128px);padding-bottom:clamp(64px,9vw,128px)}
+.next .label{margin-bottom:20px}
+.next-title{margin:0;max-width:1180px;font-size:clamp(36px,6vw,88px);line-height:1.06;font-weight:400;letter-spacing:-.02em}
+.next:hover .next-title{text-decoration:underline;text-underline-offset:10px;text-decoration-thickness:3px}
+
+/* voet */
+.foot{padding-top:48px;padding-bottom:56px;font-size:20px}
+.foot p{margin:0 0 12px;max-width:760px}
+.foot .links{margin-top:24px}
+.foot a:hover{text-decoration:underline;text-underline-offset:6px}
+
+@media (max-width:640px){
+  .hero{min-height:0}
+  .nav{font-size:18px}
+  .row{padding-top:28px;padding-bottom:28px}
+  .row-lead{font-size:20px}
+}

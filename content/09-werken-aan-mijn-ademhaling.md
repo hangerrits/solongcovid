@@ -1,0 +1,7 @@
+# Werken aan mijn ademhaling
+
+Op de site van CFS-hilfe staan een paar video's van Buteyko ademhalingsoefeningen. Ik bekijk ze met medium interesse. Aan de ene kant wil ik me openstellen om alles te doen om te genezen, aan de andere kant heb ik een hekel aan kwakzalverij en veel zelfbenoemde coaches. Dus ik moet altijd iets overwinnen om te kijken.
+Maar deze oefeningen vond ik meteen interessant. De methode lijkt totaal anders dan alles wat ik eerder geleerd heb over ademhalen. Dus ik duik van de ene video in de ander en ik begin te lezen. Fascinerend wat ik allemaal leer. Ik vrees dat ik tot nu toe alles fout deed qua ademhaling. Wie weet kan ik dan veel vooruitgang boeken als ik daar verandering in breng.
+
+Ik probeer de techniek even in simpele bewoordingen uit te leggen. Lees er vooral zelf een boek over (zie tips), dan ga je het waarschijnlijk beter begrijpen. Maar misschien kan ik je hiermee in ieder geval nieuwsgierig maken.
+De Buteyko methode komt van een Russische arts die dit ontwikkelde voor de ruimtevaart. Deze manier van ademhalen heeft eigenlijk het effect van een hoogtestage op je lichaam. Het idee is dat veel mensen veel te veel zuurstof inademen, bijvoorbeeld door grote happen lucht te nemen bij het sporten of door te snel en te veel te ademen, een soort hyperventileren. Dat is contraproductief, want als je veel zuurstof inademt, dan krijg je juist een tekort aan CO2 in je lichaam. En die zorgt er gek genoeg juist voor dat je bloed zuurstof kan opnemen.
