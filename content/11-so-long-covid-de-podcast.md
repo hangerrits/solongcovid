@@ -43,3 +43,5 @@ In aflevering 6 gaat het nogmaals over de neuropatische inzichten uit de neurobi
 Tot nu toe was de behandeling daarvan altijd gericht op het verminderen van de symptomen, maar nu wordt het duidelijk dat je met chronische ziekte niet hoeft te leven: je kan het ook om buigen.
 
 Deze inzichten worden nu ook voor andere chronische ziekten gebruikt. Wat een opluchting dat er nu in ieder geval begrip is. Hoe triest is het dat mensen die ziek zijn ook nog eens gestigmatiseerd worden? Alsof zij er iets aan kunnen doen dat de wetenschap nog niet zo ver was dat die hun ziekte kon begrijpen.
+
+Update: inmiddels staat de podcast ook op Youtube en daar kan je er met Closed Caption ondertiteling bij zien in het Engels of Duits, zie: https://www.youtube.com/watch?v=oSD5h1Zpm1A
